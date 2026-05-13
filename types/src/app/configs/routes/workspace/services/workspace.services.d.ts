@@ -1,0 +1,13 @@
+import { CreateEntitlementModel, CreatePlanEntitlementsModel, CreatePlanModel, DeleteEntitlementModel, DeletePlanEntitlementsModel, DeletePlanModel, GetPlanEntitlementsByPlanIdModel, UpdateEntitlementModel, UpdatePlanEntitlementsModel, UpdatePlanModel } from "../interfaces/modelsInterface";
+export declare function getEntitlements(): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function createEntitlement(requestData: CreateEntitlementModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function updateEntitlement(requestData: UpdateEntitlementModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function deleteEntitlement(requestData: DeleteEntitlementModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function getPlans(): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function createPlan(requestData: CreatePlanModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function updatePlan(requestData: UpdatePlanModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function deletePlan(requestData: DeletePlanModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function getPlanEntitlementsByPlanId(requestData: GetPlanEntitlementsByPlanIdModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function createPlanEntitlement(requestData: CreatePlanEntitlementsModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function updatePlanEntitlement(requestData: UpdatePlanEntitlementsModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;
+export declare function deletePlanEntitlement(requestData: DeletePlanEntitlementsModel): Promise<import("../../../../../@horizechWorkspace/api_result").APIResult>;

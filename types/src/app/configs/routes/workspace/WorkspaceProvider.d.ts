@@ -1,0 +1,32 @@
+import React from "react";
+import { WorkspaceEntitlement, WorkspacePlan, WorkspacePlanEntitlement } from "./interfaces/workspaceInterfaces";
+import { CreateEntitlementModel, CreatePlanEntitlementsModel, CreatePlanModel, UpdateEntitlementModel, UpdatePlanEntitlementsModel, UpdatePlanModel } from "./interfaces/modelsInterface";
+export type WorkspaceContextType = {
+    isLoading: boolean;
+    isLoggedIn: boolean;
+    entitlements: WorkspaceEntitlement[];
+    isReloading: boolean;
+    GetEntitlements: () => Promise<void>;
+    setEntitlements: (entitlement: WorkspaceEntitlement[]) => void;
+    CreateEntitlement: (entitlement: CreateEntitlementModel) => Promise<void>;
+    UpdateEntitlement: (entitlement: UpdateEntitlementModel) => Promise<void>;
+    DeleteEntitlement: (entitlementId: string) => Promise<void>;
+    plans: WorkspacePlan[];
+    GetPlans: () => Promise<void>;
+    setPlans: (plan: WorkspacePlan[]) => void;
+    CreatePlan: (plan: CreatePlanModel) => Promise<void>;
+    UpdatePlan: (plan: UpdatePlanModel) => Promise<void>;
+    DeletePlan: (planId: string) => Promise<void>;
+    planEntitlements: WorkspacePlanEntitlement[];
+    GetPlanEntitlementsByPlanId: (planId: string) => Promise<void>;
+    CreatePlanEntitlement: (planEntitlement: CreatePlanEntitlementsModel) => Promise<void>;
+    UpdatePlanEntitlement: (planplanEntitlement: UpdatePlanEntitlementsModel) => Promise<void>;
+    DeletePlanEntitlement: (planEntitlementId: string) => Promise<void>;
+    RedirectToLogin: () => void;
+};
+export declare const WorkSpaceContext: React.Context<WorkspaceContextType>;
+export type WorkspaceProviderProps = {
+    children: React.ReactNode;
+};
+export declare function WorkspaceProvider({ children }: WorkspaceProviderProps): import("react/jsx-runtime").JSX.Element;
+export default WorkspaceProvider;
